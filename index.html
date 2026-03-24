@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 8 - ICT12267</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        /* กำหนด Font */
+        @import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap');
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        /* ธีมสีหลัก */
+        :root {
+            --primary-color: #004085; /* น้ำเงินเข้ม */
+            --secondary-color: #ffc107; /* ทอง/เหลือง */
+            --accent-color: #0056b3; /* น้ำเงินสว่าง */
+            --text-dark: #343a40;
+            --text-light: #ffffff;
+        }
+
+        /* ปรับขนาดตัวอักษรพิเศษ */
+        .x-small { font-size: 0.8rem; }
+
+        /* Banner Style */
+        .banner {
+            background-image: linear-gradient(rgba(0, 64, 133, 0.8), rgba(0, 64, 133, 0.9)), 
+                              url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1600&auto=format&fit=crop'); /* รูปพื้นหลังเกี่ยวกับ Tech */
+            background-size: cover;
+            background-position: center;
+            height: 350px;
+        }
+        .btn-theme-outline {
+            color: var(--secondary-color);
+            border-color: var(--secondary-color);
+        }
+        .btn-theme-outline:hover {
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            border-color: var(--secondary-color);
+        }
+
+        /* Card Style */
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+        }
+        .btn-theme-solid {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            transition: background-color 0.3s ease;
+        }
+        .btn-theme-solid:hover {
+            background-color: var(--accent-color);
+            color: white;
+        }
+
+        /* Footer Style */
+        .footer {
+            background-color: #1a1a1a !important; /* ดำเข้มขึ้น */
+        }
+        .footer-link {
+            text-decoration: none;
+            color: rgba(255,255,255,0.7);
+            transition: color 0.3s ease;
+        }
+        .footer-link:hover {
+            color: var(--secondary-color);
+        }
+        .social-icon {
+            font-size: 1.2rem;
+            width: 35px;
+            height: 35px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            color: white;
+            text-decoration: none;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+        .social-icon:hover {
+            transform: scale(1.1);
+            color: white;
+        }
+        .social-icon.fb { background-color: #3b5998; }
+        .social-icon.fb:hover { background-color: #4c70ba; }
+        .social-icon.ig { background-color: #e4405f; }
+        .social-icon.ig:hover { background-color: #ed6c85; }
+        .social-icon.tw { background-color: #1da1f2; }
+        .social-icon.tw:hover { background-color: #4dc2f7; }
+        
+        /* เปลี่ยนสี Icon ใน Footer */
+        .footer i.text-danger {
+            color: var(--secondary-color) !important;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="banner d-flex align-items-center justify-content-center text-center text-white">
+        <div class="container">
+            <h1 class="fw-bold display-5 mb-3">ยินดีต้อนรับสู่ ICT12267</h1>
+            <p class="lead small mb-4">พื้นที่สร้างสรรค์สำหรับคนรักศิลปะและนวัตกรรมเทคโนโลยี</p>
+            <a href="#services" class="btn btn-theme-outline px-4 py-2">เริ่มต้นใช้งาน</a>
+        </div>
+    </header>
+
+    <main id="services" class="container py-5">
+        <h3 class="text-center mb-5 fw-bold" style="color: var(--primary-color);">บริการระดับมืออาชีพ</h3>
+        <div class="row g-4 justify-content-center">
+            
+            <div class="col-md-4 col-lg-3">
+                <div class="card h-100 shadow-sm border-0 card-hover">
+                    <img src="https://images.unsplash.com/photo-1539635278303-d4002c07eae3?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="บริการไกด์นำเที่ยวเชิงวัฒนธรรม" style="height: 250px; object-fit: cover;">
+                    <div class="card-body text-center p-4">
+                        <h6 class="fw-bold mb-2">ไกด์นำเที่ยว</h6>
+                        <p class="x-small text-muted mb-3">สัมผัสประสบการณ์ท่องเที่ยวเชิงประวัติศาสตร์และวัฒนธรรมแบบเจาะลึก</p>
+                        <button class="btn btn-theme-solid btn-sm px-3">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-3">
+                <div class="card h-100 shadow-sm border-0 card-hover">
+                    <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=400&h=500&auto=format&fit=crop" class="card-img-top" alt="บริการรับถ่ายภาพมืออาชีพ" style="height: 250px; object-fit: cover;">
+                    <div class="card-body text-center p-4">
+                        <h6 class="fw-bold mb-2">รับถ่ายภาพ</h6>
+                        <p class="x-small text-muted mb-3">บันทึกความทรงจำในทุกโอกาสสำคัญ ด้วยทีมงานมืออาชีพและอุปกรณ์ครบครัน</p>
+                        <button class="btn btn-theme-solid btn-sm px-3">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-lg-3">
+                <div class="card h-100 shadow-sm border-0 card-hover">
+                    <img src="https://images.unsplash.com/photo-1587440871875-191322ee64b0?q=80&w=400&h=500&auto=format&fit=crop" class="card-img-top" alt="บริการตกแต่งและแต่งสีรูปภาพ" style="height: 250px; object-fit: cover;">
+                    <div class="card-body text-center p-4">
+                        <h6 class="fw-bold mb-2">ตกแต่งรูปภาพ</h6>
+                        <p class="x-small text-muted mb-3">ปรับแต่งแสง สี และรีทัชภาพระดับโปร เพื่อผลลัพธ์ที่สมบูรณ์แบบที่สุด</p>
+                        <button class="btn btn-theme-solid btn-sm px-3">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </main>
+
+    <footer class="footer bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-5">
+                    <h6 class="fw-bold mb-3 text-uppercase" style="color: var(--secondary-color);">ข้อมูลติดต่อ</h6>
+                    <p class="x-small mb-2 d-flex align-items-start"><i class="fas fa-map-marker-alt text-danger me-2 mt-1"></i> <span>123 ถนนวิทยากร แขวงบางเขน เขตบางเขน กรุงเทพฯ 10220</span></p>
+                    <p class="x-small mb-2"><i class="fas fa-phone text-danger me-2"></i> โทร: 02-123-4567</p>
+                    <p class="x-small mb-2"><i class="fas fa-envelope me-2" style="color: var(--secondary-color);"></i> อีเมล: info@ict12267.ac.th</p>
+                </div>
+                
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3 text-uppercase" style="color: var(--secondary-color);">เมนูด่วน</h6>
+                    <ul class="list-unstyled x-small">
+                        <li class="mb-1"><a href="#services" class="footer-link">บริการของเรา</a></li>
+                        <li class="mb-1"><a href="#" class="footer-link">เกี่ยวกับเรา</a></li>
+                        <li class="mb-1"><a href="#" class="footer-link">ติดต่อเรา</a></li>
+                        <li class="mb-1"><a href="#" class="footer-link">นโยบายความเป็นส่วนตัว</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-4">
+                    <h6 class="fw-bold mb-3 text-uppercase" style="color: var(--secondary-color);">ติดตามเรา</h6>
+                    <div class="d-flex gap-2">
+                        <a href="https://www.facebook.com/spu.informatics" target="_blank" class="social-icon fb"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/it__spu/" target="_blank" class="social-icon ig"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com" target="_blank" class="social-icon tw"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="border-secondary mt-5 mb-4">
+            
+            <div class="text-center">
+                <p class="x-small text-white-50 mb-0">© 2026 ICT12267. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
